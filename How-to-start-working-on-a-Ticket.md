@@ -9,7 +9,7 @@ On the bottom right side of the Ticket, Click the `Create a branch` to create a 
 <img width="389" height="342" alt="image" src="https://github.com/user-attachments/assets/6803fd02-3cd0-425c-b5a6-081adde4f147" />
 <img width="530" height="446" alt="image" src="https://github.com/user-attachments/assets/2f437228-ede6-4678-b421-8d7e547be0e6" />
 
-Click the `Create branch` button and copy the command to be pasted on the terminal:
+Click the `Create branch` button and copy the command to be pasted on the terminal, **NOTE**: run `git pull` first before running the copied commands:
 
 <img width="530" height="446" alt="image" src="https://github.com/user-attachments/assets/cc333153-4d90-447e-bdee-0d91c614de22" />
 <img width="677" height="140" alt="image" src="https://github.com/user-attachments/assets/32a17e06-2dfe-4ed0-b1c4-27f84de39d60" />
