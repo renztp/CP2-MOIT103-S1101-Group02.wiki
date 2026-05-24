@@ -15,7 +15,7 @@ git add .
 git commit -m "feat: implement user authentication for ticket #123"
 
 # 3. Push your branch to the remote server
-git push origin your-branch-name
+git push your-branch-name
 ```
 
 ## Phase 2: Syncing with Main (Rebasing)
@@ -38,7 +38,7 @@ git commit --allow-empty -m "chore: rebased with origin main"
 2. Force Push Your Changes
 Because rebasing rewrites your branch's history, Git will warn you that your local branch has diverged from the remote server. This is completely expected. You can safely force-push to update GitHub:
 ```bash
-git push -f origin your-branch-name
+git push -f
 ```
 
 ## Phase 4: Creating the Pull Request (PR)
